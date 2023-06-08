@@ -1,0 +1,1 @@
+List of subreddits which are planning to permanently shut down on June 12th.
